@@ -1,13 +1,25 @@
 {
-  "fechaGeneracion": "2025-12-04T01:01:32.061Z",
-  "totalArchivos": 3,
+  "fechaGeneracion": "2025-12-04T02:12:20.149Z",
+  "totalArchivos": 5,
   "estadisticasGlobales": {
-    "totalPalabras": 39,
-    "totalCaracteres": 233,
+    "totalPalabras": 65,
+    "totalCaracteres": 391,
     "promedioPalabras": 13,
-    "archivosProcesados": 3
+    "archivosProcesados": 5
   },
   "detalleArchivos": [
+    {
+      "palabras": 15,
+      "caracteres": 92,
+      "lineas": 5,
+      "ruta": "demo-archivos/copia-notas.md"
+    },
+    {
+      "palabras": 11,
+      "caracteres": 66,
+      "lineas": 1,
+      "ruta": "demo-archivos/documento1-mayusculas.txt"
+    },
     {
       "palabras": 11,
       "caracteres": 66,
