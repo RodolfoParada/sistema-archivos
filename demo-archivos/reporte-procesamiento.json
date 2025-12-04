@@ -1,0 +1,30 @@
+{
+  "fechaGeneracion": "2025-12-04T01:01:32.061Z",
+  "totalArchivos": 3,
+  "estadisticasGlobales": {
+    "totalPalabras": 39,
+    "totalCaracteres": 233,
+    "promedioPalabras": 13,
+    "archivosProcesados": 3
+  },
+  "detalleArchivos": [
+    {
+      "palabras": 11,
+      "caracteres": 66,
+      "lineas": 1,
+      "ruta": "demo-archivos/documento1.txt"
+    },
+    {
+      "palabras": 13,
+      "caracteres": 75,
+      "lineas": 1,
+      "ruta": "demo-archivos/documento2.txt"
+    },
+    {
+      "palabras": 15,
+      "caracteres": 92,
+      "lineas": 5,
+      "ruta": "demo-archivos/notas.md"
+    }
+  ]
+}
